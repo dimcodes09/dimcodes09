@@ -58,7 +58,7 @@ Plus React Native, Hono.js, WebRTC, Prisma, Razorpay, Groq API, NVIDIA NIM, ONNX
 | result | hackathon | with |
 |:--|:--|:--|
 | **Runner-Up** (zonal) | NASA Space Apps Challenge 2026 | GRAVITY |
-| **2nd Runner-Up** | TIT Srijan Hackathon 2026 | CampusMart |
+| **Runner-Up** | TIT Srijan Hackathon 2026 | CampusMart |
 | **Best Project** | Kleos 4.0, D Y Patil University | Legal TimeLock Network |
 | **Top 6** of 20 | Buildathon LNCT | FinNext |
 | **Top 10** | BGI Hackathon | Zyvora |
