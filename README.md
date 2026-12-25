@@ -14,7 +14,7 @@
 
 </div>
 
-### 01 · whoamiii
+### 01 · whoamii
 
 ```ts
 const divyanshu = {
